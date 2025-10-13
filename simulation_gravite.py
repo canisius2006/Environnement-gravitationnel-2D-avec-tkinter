@@ -287,7 +287,7 @@ class gravite(tk.Frame):
         if axe =='x':
             # with open('cool.txt','+a') as f:
             #     f.write(f'x : {angle_actuelle} \n ')
-            return 180 - angle_actuelle
+            return angle_actuelle + 180
         if axe=='y':
             # with open('cool.txt','+a') as f:
             #     f.write(f'y : {angle_actuelle} \n ')
